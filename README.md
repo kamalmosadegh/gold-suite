@@ -46,3 +46,7 @@ Questions or the full suite: reach out on X — [@kamalmdh](https://x.com/kamalm
 ## Benchmark
 
 Measured against five well-known TradingView indicator suites (LuxAlgo, PipTrend, Flux Charts, ChartPrime, Zeiierman) on the same rubric and the same fixed backtest window, the full Gold Suite scored **85/100** — 41+ points ahead of every rival. Rivals publish no backtest period or verifiable stats at all. Details on the backtest page above.
+
+## Live alerts
+
+Live kill-zone alerts + a public scoreboard — every alert scored in public: https://t.me/ZonePulseAlerts
