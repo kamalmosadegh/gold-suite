@@ -50,3 +50,29 @@ Measured against five well-known TradingView indicator suites (LuxAlgo, PipTrend
 ## Live alerts
 
 Live kill-zone alerts + a public scoreboard — every alert scored in public: https://t.me/ZonePulseAlerts
+
+Gold Suite Module 1 for MetaTrader 5 (Kill-Zone + SELL BOS Signal Edition)
+
+Bring the Gold Suite 15m XAU/USD Kill-Zone + Non-Repainting BOS Signal engine natively to MetaTrader 5 (.ex5).
+
+Verified 11-Month Real-Tick Audit (SELL BOS Only):
+- Symbol & Timeframe: XAU/USD (GOLDmicro), M15
+- Period: Jan 1, 2026 to Nov 30, 2026 (100% real ticks, 86.2M ticks)
+- Trades: 48 SELL BOS trades (33.33% win rate, 16 full +2.5R wins)
+- Audited Net Profit: +$196.77 on $1,000 deposit (Profit Factor 1.93, 3.86:1 realized R:R)
+- Default Mode: SELL BOS Only (optional toggle for Both / BUY Only included in inputs)
+
+What Is Included:
+- Compiled MetaTrader 5 indicator (.ex5) locked to your personal MT5 account number
+- Non-repainting 5-bar Swing BOS signals with 1H trend filter, Wilder ADX(14) gate, and London/NY Kill Zone shading
+- Automated Managed Stop (1.0x ATR), +1.0R Breakeven (TP1), and +2.5R Target (TP2) step-lines + live on-chart status panel
+- 72-hour free trial available before purchasing
+
+How to Buy ($29 USDT - One-Time License):
+1. Send exactly $29 USDT via the TRON (TRC20) network to:
+ TJ55nFLqS6uJ8hxE41QP4ZqEKzWJP51gez
+2. Email your TRC20 Transaction ID (TxID) and your MetaTrader 5 Account Number (Login ID) to:
+ kamalmosadegh6977@gmail.com
+3. Receive your personal account-locked GoldSuite_Module1_KillZone_Signal.ex5 file within a few hours. Drop it into MQL5 -> Indicators, load it onto a 15m XAU/USD chart, and you are live.
+
+Disclaimer: Trading involves risk. Past backtest performance does not guarantee future results. This software is an analytical indicator tool and not financial advice.
