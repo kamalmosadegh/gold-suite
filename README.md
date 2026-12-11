@@ -1,3 +1,5 @@
+**Now on MetaTrader 5:** Gold Suite Module 1 — 15m XAU/USD Kill-Zone + SELL BOS, audited PF 1.93, +$196.77 over 11 months — is now available as a native .ex5. 72-hour free trial, then a one-time $29 USDT licence: [trial download](https://github.com/kamalmosadegh/gold-suite/releases/tag/module1-trial-72h) · checkout details below.
+
 # Gold Suite FREE — Gold-only TradingView indicator for XAU/USD
 
 A free, gold-only indicator for XAU/USD. Non-repainting BOS signals on confirmed swing breaks, filtered by trend, 1h agreement and the London & New York kill zones — with the trade plan plotted on every signal and a measured 6-month backtest to back it up.
